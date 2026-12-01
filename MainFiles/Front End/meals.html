@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Meals - MealMate</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Find Your Next Meal</h1>
+        <p>Discover meals that match your taste and ingredients!</p>
+
+        <button class="nav-button"
+            onclick="window.location.href='index.html'">
+            Back Home
+        </button>
+    </header>
+
+    <main class="find-container">
+
+        <section class="search-section">
+            <h2>Search for Meals</h2>
+
+            <input
+                type="text"
+                id="mealSearch"
+                placeholder="Search meals or ingredients..."
+            >
+
+            <button class="nav-button" onclick="searchMeals()">
+                Search
+            </button>
+        </section>
+
+        <section class="filter-section">
+            <h2>Meal Preferences</h2>
+
+            <label for="mealType">Meal Type:</label>
+            <select id="mealType">
+                <option value="all">All Meals</option>
+                <option value="breakfast">Breakfast</option>
+                <option value="lunch">Lunch</option>
+                <option value="dinner">Dinner</option>
+                <option value="snack">Snacks</option>
+            </select>
+
+            <label for="dietType">Dietary Preference:</label>
+            <select id="dietType">
+                <option value="all">All Preferences</option>
+                <option value="vegetarian">Vegetarian</option>
+                <option value="vegan">Vegan</option>
+                <option value="high-protein">High Protein</option>
+            </select>
+        </section>
+
+        <section class="meals-section">
+            <h2>Available Meals</h2>
+
+            <div class="meal-grid" id="mealGrid">
+
+                <div class="meal-card" data-type="dinner"
+                    data-diet="high-protein">
+                    <h3>Grilled Chicken Bowl</h3>
+                    <p>Chicken, rice, broccoli, and seasoning.</p>
+                    <p>Prep Time: 30 minutes</p>
+                </div>
+
+                <div class="meal-card" data-type="lunch"
+                    data-diet="vegetarian">
+                    <h3>Vegetable Wrap</h3>
+                    <p>Lettuce, tomatoes, cucumbers, and hummus.</p>
+                    <p>Prep Time: 15 minutes</p>
+                </div>
+
+                <div class="meal-card" data-type="breakfast"
+                    data-diet="vegetarian">
+                    <h3>Avocado Toast</h3>
+                    <p>Toast, avocado, eggs, and seasoning.</p>
+                    <p>Prep Time: 10 minutes</p>
+                </div>
+
+                <div class="meal-card" data-type="dinner"
+                    data-diet="vegan">
+                    <h3>Vegan Pasta</h3>
+                    <p>Pasta, tomatoes, spinach, and olive oil.</p>
+                    <p>Prep Time: 25 minutes</p>
+                </div>
+
+            </div>
+
+            <p id="noResults" style="display:none;">
+                No meals found. Try different search filters!
+            </p>
+
+        </section>
+
+    </main>
+             
+
+</body>
+</html>

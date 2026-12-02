@@ -71,24 +71,19 @@ body {
 }
 
 .backbutton {
-    position: fixed;
-    top: 20px;
-    right: 20px;
     padding: 12px 20px;
     border: none;
     border-radius: 50px;
     background-color: #2f704e;
     color: white;
-    cursor: pointer;
     font-size: 25px;
-    z-index: 1000;
+    cursor: pointer;
 }
 
 .backbutton:hover {
     background-color: #286b47;
 }
 
-/* Two box container */
 .mealcontainer {
     display: flex;
     justify-content: space-between;

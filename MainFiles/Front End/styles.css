@@ -96,23 +96,4 @@
         width: 90%;
         max-width: 550px;
     }
-    .meals-header {
-        position: absolute;
-        top: 25px;
-        left: 25px;
-        background-color: #3b8f62;
-        padding: 15px 30px;
-        border-radius: 50px;
-        color: white;
-        text-align: left;
-    }
-
-    .meals-header h1 {
-        margin: 0;
-        font-size: 24px;
-    }
-
-    .meals-header p {
-        margin: 5px 0 0 0;
-        font-size: 14px;
-    }
+    

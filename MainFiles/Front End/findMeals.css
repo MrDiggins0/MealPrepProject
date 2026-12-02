@@ -1,0 +1,102 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #DFF4EE;
+    color: #333;
+}
+
+/* Header */
+.mealsheader {
+    position: absolute;
+    top: 25px;
+    left: 50px;
+    width: 450px;
+    background-color: #3b8f62;
+    padding: 15px 30px;
+    border-radius: 50px;
+    color: white;
+    text-align: center;
+}
+
+.mealsheader h1 {
+    margin: 0;
+    font-size: 35px;
+    color: white;
+}
+
+.mealsheader p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: white;
+}
+
+/* Back Button */
+.backbutton {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    background-color: #3b8f62;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    z-index: 1000;
+}
+
+.backbutton:hover {
+    background-color: #286b47;
+}
+
+/* Search Container */
+.find-container {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 70%;
+    max-width: 650px;
+}
+
+/* Search Bar */
+.search-bar {
+    flex: 1;
+    padding: 15px 20px;
+    border: 2px solid #ddd;
+    border-radius: 50px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-bar:focus {
+    border-color: #3b8f62;
+    box-shadow: 0 0 6px rgba(59, 143, 98, 0.3);
+}
+
+/* Search Button */
+.nav-button {
+    background-color: #3b8f62;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #286b47;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+

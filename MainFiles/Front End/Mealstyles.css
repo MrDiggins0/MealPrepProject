@@ -26,8 +26,8 @@
 
     .backbutton {
         position: fixed;
-        top: 20px;
-        right: 20px;
+        top: 15px;
+        right: 15px;
         padding: 12px 20px;
         border: none;
         border-radius: 50px;

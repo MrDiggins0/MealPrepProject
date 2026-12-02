@@ -100,7 +100,7 @@ body {
 
 .mealbox {
     flex: 1;
-    min-height: 350px;
+    min-height: 500px;
     background-color: white;
     border-radius: 20px;
     padding: 30px;

@@ -26,12 +26,12 @@
 
     .backbutton {
         position: fixed;
-        top: 25px;
-        right: 25px;
-        padding: 12px 20px;
+        top: 20px;
+        right: 20px;
+        padding: 12px 15px;
         border: none;
         border-radius: 50px;
-        background-color: #2f704e;
+        background-color: black;
         color: white;
         cursor: pointer;
         font-size: 40px;

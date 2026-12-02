@@ -25,8 +25,8 @@
 
 
     .backbutton {
-        position: fixed;
-        top: 15px;
+        position: absolute;
+        top: 10px;
         right: 15px;
         padding: 12px 20px;
         border: none;
@@ -45,67 +45,53 @@
 
 
 
-body {
-    margin: 0;
-    padding: 0;
-    font-family: Arial, sans-serif;
-    background-color: #DFF4EE;
-    color: #333;
-}
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: #DFF4EE;
+        color: #333;
+    }
 
-.mealsheader {
-    background-color: #3b8f62;
-    padding: 15px 30px;
-    color: white;
-    text-align: center;
-}
+    .mealsheader {
+        background-color: #3b8f62;
+        padding: 15px 30px;
+        color: white;
+        text-align: center;
+    }
 
-.mealsheader h1 {
-    margin: 0;
-    font-size: 35px;
-}
+    .mealsheader h1 {
+        margin: 0;
+        font-size: 35px;
+    }
 
-.mealsheader p {
-    margin: 5px 0 0;
-    font-size: 14px;
-}
+    .mealsheader p {
+        margin: 5px 0 0;
+        font-size: 14px;
+    }
 
-.backbutton {
-    padding: 12px 20px;
-    border: none;
-    border-radius: 50px;
-    background-color: #2f704e;
-    color: white;
-    font-size: 25px;
-    cursor: pointer;
-}
-
-.backbutton:hover {
-    background-color: #286b47;
-}
-
-.mealcontainer {
-    display: flex;
-    justify-content: space-between;
-    gap: 40px;
-    margin: 60px auto;
-    width: 85%;
-}
+    .mealcontainer {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+        margin: 60px auto;
+        width: 85%;
+    }
 
 
-.mealbox {
-    flex: 1;
-    min-height: 600px;
-    background-color: white;
-    border-radius: 20px;
-    padding: 30px;
-    text-align: center;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-    transition: transform 0.3s ease;
-}
+    .mealbox {
+        flex: 1;
+        min-height: 600px;
+        background-color: white;
+        border-radius: 20px;
+        padding: 30px;
+        text-align: center;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+        transition: transform 0.3s ease;
+    }
 
-.mealbox:hover {
-    transform: translateY(-5px);
-}
+    .mealbox:hover {
+        transform: translateY(-5px);
+    }
 
 

@@ -6,3 +6,7 @@ python3 -m http.server 8080
 
 ENTER THIS LINK IN BROWSER AFTER:
 http://localhost:8080/MainFiles/Front%20End/login.html
+
+
+DEPLOYABLE WEBSITE:
+https://mealmate-deploy-dc.vercel.app/MainFiles/Front%20End/login.html

@@ -72,15 +72,15 @@ body {
 
 .backbutton {
     position: fixed;
-    top: 15px;
-    right: 15px;
+    top: 20px;
+    right: 20px;
     padding: 12px 20px;
     border: none;
     border-radius: 50px;
     background-color: #2f704e;
     color: white;
     cursor: pointer;
-    font-size: 18px;
+    font-size: 25px;
     z-index: 1000;
 }
 
@@ -100,7 +100,7 @@ body {
 
 .mealbox {
     flex: 1;
-    min-height: 500px;
+    min-height: 700px;
     background-color: white;
     border-radius: 20px;
     padding: 30px;

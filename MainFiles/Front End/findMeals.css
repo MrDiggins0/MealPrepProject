@@ -7,7 +7,7 @@ body {
     color: #333;
 }
 
-/* Header */
+
 .mealsheader {
     position: absolute;
     top: 25px;
@@ -32,7 +32,7 @@ body {
     color: white;
 }
 
-/* Back Button */
+
 .backbutton {
     position: fixed;
     top: 25px;
@@ -52,7 +52,7 @@ body {
     background-color: #286b47;
 }
 
-/* Search Container */
+
 .find-container {
     position: absolute;
     top: 45%;
@@ -65,7 +65,6 @@ body {
     max-width: 650px;
 }
 
-/* Search Bar */
 .search-bar {
     flex: 1;
     padding: 15px 20px;
@@ -80,7 +79,6 @@ body {
     box-shadow: 0 0 6px rgba(59, 143, 98, 0.3);
 }
 
-/* Search Button */
 .nav-button {
     background-color: #3b8f62;
     color: white;

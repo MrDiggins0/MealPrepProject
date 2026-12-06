@@ -1,100 +1,68 @@
-    body {
-        margin: 0;
-        padding: 0;
-        font-family: Arial, sans-serif;
-        background-color: #DFF4EE;
-        color: #333;
-    }
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #DFF4EE;
+    color: #333;
+}
 
-    .mealsheader {
-        background-color: #3b8f62;
-        padding: 15px 30px;
-        color: white;
-        text-align: center;
-    }
+.mealsheader {
+    background-color: #3b8f62;
+    padding: 15px 30px;
+    color: white;
+    text-align: center;
+}
 
-    .mealsheader h1 {
-        margin: 0;
-        font-size: 35px;
-    }
+.mealsheader h1 {
+    margin: 0;
+    font-size: 35px;
+}
 
-    .mealsheader p {
-        margin: 5px 0 0;
-        font-size: 14px;
-    }
+.mealsheader p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
 
+.backbutton {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 50px;
+    background-color: #2f704e;
+    color: white;
+    cursor: pointer;
+    font-size: 40px;
+    z-index: 1000;
+}
 
-    .backbutton {
-        position: absolute;
-        top: 10px;
-        right: 15px;
-        padding: 12px 20px;
-        border: none;
-        border-radius: 50px;
-        background-color: #2f704e;
-        color: white;
-        cursor: pointer;
-        font-size: 40px;
-        z-index: 1000;
-    }
+.backbutton:hover {
+    background-color: #286b47;
+}
 
-    .backbutton:hover {
-        background-color: #286b47;
-    }
+.mealcontainer {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 60px auto;
+    width: 85%;
+}
 
+.mealbox {
+    flex: 1;
+    min-height: 600px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
 
-
-
-    body {
-        margin: 0;
-        padding: 0;
-        font-family: Arial, sans-serif;
-        background-color: #DFF4EE;
-        color: #333;
-    }
-
-    .mealsheader {
-        background-color: #3b8f62;
-        padding: 15px 30px;
-        color: white;
-        text-align: center;
-    }
-
-    .mealsheader h1 {
-        margin: 0;
-        font-size: 35px;
-    }
-
-    .mealsheader p {
-        margin: 5px 0 0;
-        font-size: 14px;
-    }
-
-    .mealcontainer {
-        display: flex;
-        justify-content: space-between;
-        gap: 40px;
-        margin: 60px auto;
-        width: 85%;
-    }
-
-
-    .mealbox {
-        flex: 1;
-        min-height: 600px;
-        background-color: white;
-        border-radius: 20px;
-        padding: 30px;
-        text-align: center;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-        transition: transform 0.3s ease;
-    }
-
-    .mealbox:hover {
-        transform: translateY(-5px);
-    }
-
-
+.mealbox:hover {
+    transform: translateY(-5px);
+}
 
 .mealbox h2 {
     color: #2f704e;
@@ -144,11 +112,9 @@
     display: flex;
     flex-direction: column;
     gap: 15px;
-
     flex: 1;
     min-height: 0;
     overflow-y: auto;
-
     padding: 5px 10px 5px 5px;
 }
 
@@ -182,7 +148,6 @@
     transform: translateY(-3px);
 }
 
-=
 .meal-list::-webkit-scrollbar {
     width: 8px;
 }
@@ -194,4 +159,40 @@
 
 .meal-list::-webkit-scrollbar-track {
     background-color: #eaf7f1;
+}
+
+/* Drag and Drop */
+.meal[draggable="true"] {
+    cursor: grab;
+    user-select: none;
+}
+
+.meal[draggable="true"]:active {
+    cursor: grabbing;
+}
+
+.scheduled-meal {
+   background-color: #c2e8d6;
+    margin-top: 10px;
+    cursor: default;
+}
+
+.scheduled-meal {
+    position: relative;
+    padding-right: 40px;
+}
+
+.remove-meal {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: #2f704e;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.remove-meal:hover {
+    color: #a33;
 }

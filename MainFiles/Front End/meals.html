@@ -3,101 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meals</title>
+    <title> My Meals</title>
 
     <link rel="stylesheet" href="Mealstyles.css">
+    <script type="module" src="Meals.js"></script>
 </head>
 <body>
-     <header class="mealsheader">
-        <h1 id="meals">Meal</h1>
+
+    <header class="mealsheader">
+        <h1 id="meals">My Meals</h1>
         <p>Discover meals that match your taste and ingredients!</p>
+
         <button class="backbutton" onclick="window.location.href='front.html'">
-        Back Home
-    </button>
+            Back Home
+        </button>
     </header>
-    
+
     <div class="mealcontainer">
 
-         <div class="mealbox">
-        <h2>Weekly Meal Calendar</h2>
+        <div class="mealbox">
+            <h2>Weekly Meal Calendar</h2>
 
-        <div class="calendar">
-            <div class="calendar-day">
-                <h3>Sunday</h3>
-            </div>
+            <div class="calendar">
 
-            <div class="calendar-day">
-                <h3>Monday</h3>
-            </div>
+                <div class="calendar-day day">
+                    <h3>Sunday</h3>
+                </div>
 
-            <div class="calendar-day">
-                <h3>Tuesday</h3>
-            </div>
+                <div class="calendar-day day">
+                    <h3>Monday</h3>
+                </div>
 
-            <div class="calendar-day">
-                <h3>Wednesday</h3>
-            </div>
+                <div class="calendar-day day">
+                    <h3>Tuesday</h3>
+                </div>
 
-            <div class="calendar-day">
-                <h3>Thursday</h3>
-            </div>
+                <div class="calendar-day day">
+                    <h3>Wednesday</h3>
+                </div>
 
-            <div class="calendar-day">
-                <h3>Friday</h3>
-            </div>
+                <div class="calendar-day day">
+                    <h3>Thursday</h3>
+                </div>
 
-            <div class="calendar-day">
-                <h3>Saturday</h3>
+                <div class="calendar-day day">
+                    <h3>Friday</h3>
+                </div>
+
+                <div class="calendar-day day">
+                    <h3>Saturday</h3>
+                </div>
+
             </div>
         </div>
-    </div>
 
-        
+        <div class="mealbox meal-selection">
+            <h2>Available Meals</h2>
 
-    <div class="mealbox meal-selection">
-        <h2>Available Meals</h2>
-
-        <div class="meal-list">
-
-            <div class="mini-mealbox">
-                <h3>Chicken and Rice</h3>
-                <p>Chicken, rice, and vegetables</p>
-            </div>
-
-            <div class="mini-mealbox">
-                <h3>Spaghetti</h3>
-                <p>Pasta with tomato sauce and meatballs</p>
-            </div>
-
-            <div class="mini-mealbox">
-                <h3>Grilled Chicken Salad</h3>
-                <p>Grilled chicken with fresh vegetables</p>
-            </div>
-
-            <div class="mini-mealbox">
-                <h3>Beef Tacos</h3>
-                <p>Seasoned beef with lettuce and cheese</p>
-            </div>
-
-            <div class="mini-mealbox">
-                <h3>Turkey Sandwich</h3>
-                <p>Turkey, cheese, lettuce, and tomato</p>
-            </div>
-
-            <div class="mini-mealbox">
-                <h3>Chicken Alfredo</h3>
-                <p>Creamy Alfredo pasta with chicken</p>
-            </div>
-
-            <div class="mini-mealbox">
-                <h3>Vegetable Stir Fry</h3>
-                <p>Mixed vegetables with rice</p>
-            </div>
+            <div class="meal-list"></div>
 
         </div>
-    </div>
 
-             
+    </div>
 
 </body>
 </html>

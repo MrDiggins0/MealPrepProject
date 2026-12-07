@@ -5,6 +5,7 @@
         background: linear-gradient(135deg, #e0faed, #d5ecba);
         min-height: 100vh;
         display: flex;
+        flex-direction: column;
         justify-content: center;
         align-items: center;
         color: #333;
@@ -97,3 +98,194 @@
         max-width: 550px;
     }
     
+/* Personal Water Tracker */
+.water-card {
+    background-color: white;
+    width: 90%;
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 18px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: box-shadow 0.5s ease;
+}
+
+/* Water Tracker Header */
+.water-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.water-header h2 {
+    color: #2e7d32;
+}
+
+#waterSettings {
+    background: transparent;
+    border: none;
+    color: #777;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+#waterSettings:hover {
+    color: #2e7d32;
+}
+
+/* Progress Ring */
+.water-progress {
+    position: relative;
+    width: 140px;
+    height: 140px;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.water-progress svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+}
+
+.water-track,
+.water-ring {
+    fill: none;
+    stroke-width: 10;
+}
+
+.water-track {
+    stroke: #e0edf5;
+}
+
+.water-ring {
+    stroke: #3185c5;
+    stroke-linecap: round;
+    stroke-dasharray: 408.41;
+    stroke-dashoffset: 408.41;
+    transition: stroke-dashoffset 0.6s ease,
+                stroke 0.6s ease;
+}
+
+/* Progress Ring Text */
+.water-progress-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#waterAmount {
+    font-size: 32px;
+    color: #3185c5;
+    transition: color 0.5s ease;
+}
+
+#waterPercent {
+    font-size: 18px;
+    font-weight: bold;
+    color: #3185c5;
+    margin-top: 5px;
+    transition: color 0.5s ease;
+}
+
+#waterStatus {
+    font-size: 14px;
+    color: #777;
+    transition: color 0.5s ease;
+}
+
+/* Quick Add Buttons */
+.water-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0;
+}
+
+.water-buttons button,
+#addCustomWater {
+    background-color: #3185c5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.water-buttons button:hover,
+#addCustomWater:hover {
+    background-color: #246a9e;
+}
+
+/* Custom Water Amount */
+.custom-water {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#customWater {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+/* Undo Last Entry */
+#removeWater {
+    background-color: transparent;
+    color: #777;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    transition: color 0.2s ease;
+}
+
+#removeWater:hover {
+    color: #dc3545;
+}
+
+/* Gold Completion Effect */
+.water-card.completed .water-ring {
+    stroke: #C69B32;
+}
+
+.water-card.completed .water-track {
+    stroke: #f4ebd2;
+}
+
+.water-card.completed #waterAmount,
+.water-card.completed #waterPercent,
+.water-card.completed #waterStatus {
+    color: #C69B32;
+}
+
+.water-card.completed {
+    box-shadow: 0 4px 18px rgba(198, 155, 50, 0.25);
+}
+
+.water-details {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+@media (max-width: 480px) {
+    .water-card {
+        flex-direction: column;
+    }
+
+    .water-details {
+        width: 100%;
+    }
+}

@@ -1,3 +1,4 @@
+/* General Page Styling */
 body {
     margin: 0;
     padding: 0;
@@ -6,6 +7,7 @@ body {
     color: #333;
 }
 
+/* Page Header */
 .mealsheader {
     background-color: #3b8f62;
     padding: 15px 30px;
@@ -23,6 +25,7 @@ body {
     font-size: 14px;
 }
 
+/* Back Home Button */
 .backbutton {
     position: absolute;
     top: 10px;
@@ -41,6 +44,7 @@ body {
     background-color: #286b47;
 }
 
+/* Main Meal Container */
 .mealcontainer {
     display: flex;
     justify-content: space-between;
@@ -71,6 +75,7 @@ body {
     margin-bottom: 20px;
 }
 
+/* Weekly Meal Calendar */
 .calendar {
     display: flex;
     flex-direction: column;
@@ -97,7 +102,7 @@ body {
     background-color: #c2e8d6;
 }
 
-/* Right Meal Selection Box */
+/* Available Meals Section */
 .meal-selection {
     height: 700px;
     min-height: 700px;
@@ -106,6 +111,18 @@ body {
     display: flex;
     flex-direction: column;
     overflow: hidden;
+}
+
+.available-meals-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.available-meals-header h2 {
+    margin: 0;
 }
 
 .meal-list {
@@ -118,7 +135,7 @@ body {
     padding: 5px 10px 5px 5px;
 }
 
-/* Individual Meal Boxes */
+/* Individual Meal Cards */
 .mini-mealbox {
     background-color: #DFF4EE;
     border: 2px solid #3b8f62;
@@ -148,51 +165,157 @@ body {
     transform: translateY(-3px);
 }
 
-.meal-list::-webkit-scrollbar {
-    width: 8px;
-}
-
-.meal-list::-webkit-scrollbar-thumb {
-    background-color: #3b8f62;
-    border-radius: 10px;
-}
-
-.meal-list::-webkit-scrollbar-track {
-    background-color: #eaf7f1;
-}
-
-/* Drag and Drop */
-.meal[draggable="true"] {
-    cursor: grab;
-    user-select: none;
-}
-
-.meal[draggable="true"]:active {
-    cursor: grabbing;
-}
-
-.scheduled-meal {
-   background-color: #c2e8d6;
-    margin-top: 10px;
-    cursor: default;
-}
-
+/* Scheduled Meal Cards */
 .scheduled-meal {
     position: relative;
-    padding-right: 40px;
+    padding-right: 45px;
 }
 
+/* Remove Meal Button */
 .remove-meal {
     position: absolute;
-    top: 8px;
+    top: 10px;
     right: 10px;
-    background: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: transparent;
+    color: #555;
     border: none;
-    color: #2f704e;
-    font-size: 24px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1;
     cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .remove-meal:hover {
-    color: #a33;
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Add Meal Button */
+.add-meal-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #39844d;
+    color: white;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+.add-meal-btn:hover {
+    background-color: #245c35;
+}
+
+/* Add Meal Pop-up Form */
+.meal-dialog {
+    width: 450px;
+    max-width: 90%;
+    max-height: 85vh;
+    overflow-y: auto;
+    border: none;
+    border-radius: 16px;
+    padding: 25px;
+    background: white;
+    box-sizing: border-box;
+}
+
+.meal-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.meal-dialog h2,
+.meal-dialog h3 {
+    color: #356047;
+}
+
+.meal-dialog label {
+    display: block;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.meal-dialog input,
+.meal-dialog textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Nutritional Information Grid */
+.nutrition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* Save Meal Button */
+.save-meal-btn {
+    width: 100%;
+    padding: 12px;
+    background: #39844d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* Cancel Meal Button */
+#cancelMealBtn {
+    width: 100%;
+    padding: 10px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* Meal Form Opening Animation */
+.meal-dialog[open] {
+    animation: mealFadeIn 0.3s ease-out;
+}
+
+@keyframes mealFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Background Fade Animation */
+.meal-dialog[open]::backdrop {
+    animation: backdropFadeIn 0.3s ease-out;
+}
+
+@keyframes backdropFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }

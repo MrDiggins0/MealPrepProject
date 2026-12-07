@@ -164,4 +164,68 @@ async function initialize() {
     await loadMealPlans();
 }
 
+const addMealBtn = document.getElementById("addMealBtn");
+const addMealDialog = document.getElementById("addMealDialog");
+const cancelMealBtn = document.getElementById("cancelMealBtn");
+
+addMealBtn.addEventListener("click", () => {
+    addMealDialog.showModal();
+});
+
+cancelMealBtn.addEventListener("click", () => {
+    addMealDialog.close();
+});
+// Save a new meal to Supabase
+const addMealForm = document.getElementById("addMealForm");
+
+addMealForm.addEventListener("submit", async event => {
+    event.preventDefault();
+
+    if (!currentUser) {
+        alert("You must be logged in to add a meal.");
+        return;
+    }
+
+    const formData = new FormData(addMealForm);
+
+    // Convert nutritional values to numbers
+    function getNumber(name) {
+        const value = formData.get(name);
+        return value === "" || value === null
+            ? null
+            : Number(value);
+    }
+
+    const newMeal = {
+        meal_name: formData.get("meal_name").trim(),
+        description: formData.get("description"),
+        servings: getNumber("servings"),
+        calories: getNumber("calories"),
+        protein: getNumber("protein"),
+        carbs: getNumber("carbs"),
+        fat: getNumber("fat"),
+        fiber: getNumber("fiber"),
+        sugar: getNumber("sugar"),
+        sodium: getNumber("sodium"),
+        saturated_fat: getNumber("saturated_fat"),
+        cholesterol: getNumber("cholesterol"),
+        created_at: new Date().toISOString()
+    };
+
+    const { error } = await supabase
+        .from("Meals")
+        .insert(newMeal);
+
+    if (error) {
+        console.error("Error adding meal:", error);
+        alert("Unable to save meal: " + error.message);
+        return;
+    }
+
+    addMealForm.reset();
+    addMealDialog.close();
+
+    await loadMeals();
+});
+
 initialize();

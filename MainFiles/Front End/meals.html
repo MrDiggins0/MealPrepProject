@@ -58,13 +58,89 @@
         </div>
 
         <div class="mealbox meal-selection">
-            <h2>Available Meals</h2>
 
+            <div class="available-meals-header">
+                <h2>Available Meals</h2>
+                <button id="addMealBtn" 
+                        class="add-meal-btn"
+                        type="button"
+                        aria-label="Add new meal">+</button>
+            </div>
+        
             <div class="meal-list"></div>
-
+        
         </div>
 
     </div>
+    <dialog id="addMealDialog" class="meal-dialog">
 
+        <form id="addMealForm">
+    
+            <h2>Add New Meal</h2>
+    
+            <label>Meal Name</label>
+            <input type="text" name="meal_name" required>
+    
+            <label>Description</label>
+            <textarea name="description"></textarea>
+    
+            <h3>Nutritional Information</h3>
+            <p>Nutritional values per serving</p>
+    
+            <div class="nutrition-grid">
+    
+                <label>Servings
+                    <input type="number" name="servings" min="1" value="1" required>
+                </label>
+    
+                <label>Calories (kcal)
+                    <input type="number" name="calories" min="0" required>
+                </label>
+    
+                <label>Protein (g)
+                    <input type="number" name="protein" min="0" step="any">
+                </label>
+    
+                <label>Carbs (g)
+                    <input type="number" name="carbs" min="0" step="any">
+                </label>
+    
+                <label>Fat (g)
+                    <input type="number" name="fat" min="0" step="any">
+                </label>
+    
+                <label>Fiber (g)
+                    <input type="number" name="fiber" min="0" step="any">
+                </label>
+    
+                <label>Sugar (g)
+                    <input type="number" name="sugar" min="0" step="any">
+                </label>
+    
+                <label>Sodium (mg)
+                    <input type="number" name="sodium" min="0" step="any">
+                </label>
+    
+                <label>Saturated Fat (g)
+                    <input type="number" name="saturated_fat" min="0" step="any">
+                </label>
+    
+                <label>Cholesterol (mg)
+                    <input type="number" name="cholesterol" min="0" step="any">
+                </label>
+    
+            </div>
+    
+            <button type="submit" class="save-meal-btn">
+                Save Meal
+            </button>
+    
+            <button type="button" id="cancelMealBtn">
+                Cancel
+            </button>
+    
+        </form>
+    
+    </dialog>
 </body>
 </html>

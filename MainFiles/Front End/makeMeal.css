@@ -26,7 +26,6 @@ body {
     font-size: 14px;
 }
 
-/* Back Home Button */
 .backbutton {
     position: absolute;
     top: 10px;
@@ -37,14 +36,13 @@ body {
     background-color: #2f704e;
     color: white;
     cursor: pointer;
-    font-size: 25px;
+    font-size: 40px;
     z-index: 1000;
 }
 
 .backbutton:hover {
     background-color: #286b47;
 }
-
 /* Main Page Layout */
 .make-main {
     display: flex;

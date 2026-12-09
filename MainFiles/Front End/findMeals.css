@@ -131,3 +131,103 @@
 .search-button:hover {
     background-color: #286b47;
 }
+
+
+.find-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 50px auto;
+    width: 90%;
+}
+
+.find-search-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.meal-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.meal-result {
+    position: relative;
+    overflow: hidden;
+    min-height: 180px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.meal-result-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.meal-result-details {
+    padding: 15px;
+}
+
+.meal-result-details h3 {
+    margin-top: 0;
+    color: #2f704e;
+}
+
+.meal-result-details p {
+    color: #555;
+}
+
+.meal-result-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(47, 112, 78, 0.90);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.meal-result:hover .meal-result-overlay,
+.meal-result:focus-within .meal-result-overlay,
+.meal-result:focus .meal-result-overlay {
+    opacity: 1;
+}
+
+.meal-result-overlay button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 25px;
+    background-color: white;
+    color: #2f704e;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.meal-result-overlay button:hover {
+    background-color: #DFF4EE;
+}
+
+.meal-result-overlay button:disabled {
+    cursor: default;
+}
+
+@media (max-width: 650px) {
+    .find-search-form {
+        flex-direction: column;
+    }
+
+    .find-search {
+        width: 80%;
+    }
+}

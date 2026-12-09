@@ -22,19 +22,43 @@ function createMeal(meal) {
     return box;
 }
 
-// Load available meals
-async function loadMeals() {
-    const { data, error } = await supabase
-        .from("Meals")
-        .select("*");
 
-    if (error) {
-        console.error(error);
+// Load only meals saved by the current user
+async function loadMeals() {
+    const { data: savedMeals, error: savedError } = await supabase
+        .from("Saved_meals")
+        .select("Meal_id")
+        .eq("user_id", currentUser.id);
+
+    if (savedError) {
+        console.error("Error loading saved meals:", savedError);
         return;
     }
 
-    meals = data;
     mealList.replaceChildren();
+
+    const mealIds = savedMeals.map(row => row.Meal_id);
+
+    if (mealIds.length === 0) {
+        const message = document.createElement("p");
+        message.textContent = "You haven't added any meals yet.";
+        mealList.appendChild(message);
+
+        meals = [];
+        return;
+    }
+
+    const { data, error } = await supabase
+        .from("Meals")
+        .select("*")
+        .in("Meal_id", mealIds);
+
+    if (error) {
+        console.error("Error loading meals:", error);
+        return;
+    }
+
+    meals = data || [];
 
     meals.forEach(meal => {
         const box = createMeal(meal);
@@ -43,14 +67,17 @@ async function loadMeals() {
 
         box.addEventListener("dragstart", event => {
             event.dataTransfer.setData(
-                "text/plain", meal.Meal_id
+                "text/plain",
+                meal.Meal_id
             );
+
             event.dataTransfer.effectAllowed = "copy";
         });
 
         mealList.appendChild(box);
     });
 }
+
 
 // Display scheduled meal
 function displayMeal(day, meal, planId) {
@@ -175,6 +202,7 @@ addMealBtn.addEventListener("click", () => {
 cancelMealBtn.addEventListener("click", () => {
     addMealDialog.close();
 });
+
 // Save a new meal to Supabase
 const addMealForm = document.getElementById("addMealForm");
 
@@ -188,9 +216,9 @@ addMealForm.addEventListener("submit", async event => {
 
     const formData = new FormData(addMealForm);
 
-    // Convert nutritional values to numbers
     function getNumber(name) {
         const value = formData.get(name);
+
         return value === "" || value === null
             ? null
             : Number(value);
@@ -206,19 +234,42 @@ addMealForm.addEventListener("submit", async event => {
         fat: getNumber("fat"),
         fiber: getNumber("fiber"),
         sugar: getNumber("sugar"),
-        sodium: getNumber("sodium"),
         saturated_fat: getNumber("saturated_fat"),
+        trans_fat: getNumber("trans_fat"),
+        sodium: getNumber("sodium"),
         cholesterol: getNumber("cholesterol"),
         created_at: new Date().toISOString()
     };
 
-    const { error } = await supabase
+    // Create the meal
+    const { data: createdMeal, error } = await supabase
         .from("Meals")
-        .insert(newMeal);
+        .insert(newMeal)
+        .select()
+        .single();
 
     if (error) {
         console.error("Error adding meal:", error);
         alert("Unable to save meal: " + error.message);
+        return;
+    }
+
+    // Add the new meal to the user's saved meals
+    const { error: savedError } = await supabase
+        .from("Saved_meals")
+        .insert({
+            user_id: currentUser.id,
+            Meal_id: createdMeal.Meal_id
+        });
+
+    if (savedError) {
+        console.error("Error saving new meal:", savedError);
+
+        alert(
+            "The meal was created, but could not be added to My Meals: " +
+            savedError.message
+        );
+
         return;
     }
 
@@ -227,5 +278,6 @@ addMealForm.addEventListener("submit", async event => {
 
     await loadMeals();
 });
+
 
 initialize();

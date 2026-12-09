@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Find Meals - MealMate</title>
     <link rel="stylesheet" href="findMeals.css">
+    <script type="module" src="findMeals.js"></script>
 </head>
 <body class="find-page">
 
@@ -18,13 +20,21 @@
     </button>
 
     <main class="find-main">
-        <input
-            type="text"
-            class="find-search"
-            placeholder="Search for meals or ingredients..."
-        >
+        <form id="mealSearchForm" class="find-search-form">
+            <input
+                type="text"
+                id="mealSearchInput"
+                class="find-search"
+                placeholder="Search for meals..."
+            >
+            <button type="submit" class="search-button">Search</button>
+        </form>
 
-        <button class="search-button">Search</button>
+        <p id="searchMessage" aria-live="polite"></p>
+
+        <section id="mealResults" class="meal-results"
+                 aria-label="Meal search results">
+        </section>
     </main>
 
 </body>

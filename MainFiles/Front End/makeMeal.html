@@ -1,3 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Meals - MealMate</title>
+    <link rel="stylesheet" href="makeMeals.css">
+    <script type="module" src="makeMeals.js"></script>
+</head>
 
 <main class="make-main">
 
@@ -5,8 +14,23 @@
     <div class="ingredient-box">
         <h2>My Ingredients</h2>
 
-        <div id="selected-ingredients">
-            <p class="empty-message">No ingredients added yet.</p>
+        <div class="selected-ingredients">
+
+            <div class="selected-ingredient">
+                <p>Chicken</p>
+                <button>Remove</button>
+            </div>
+
+            <div class="selected-ingredient">
+                <p>Rice</p>
+                <button>Remove</button>
+            </div>
+
+            <div class="selected-ingredient">
+                <p>Cheese</p>
+                <button>Remove</button>
+            </div>
+
         </div>
     </div>
 
@@ -18,55 +42,52 @@
         <div class="ingredient-search-form">
             <input
                 type="text"
-                id="ingredient-search"
                 placeholder="Search for ingredients..."
             >
 
-            <button class="search-button" onclick="searchIngredients()">
-                Search
-            </button>
+            <button class="search-button">Search</button>
         </div>
 
-        <div class="ingredient-results" id="ingredient-results">
+        <div class="ingredient-results">
 
             <div class="ingredient-result">
                 <h3>Chicken</h3>
-                <button onclick="addIngredient('Chicken')">Add</button>
+                <button>Add</button>
             </div>
 
             <div class="ingredient-result">
                 <h3>Rice</h3>
-                <button onclick="addIngredient('Rice')">Add</button>
+                <button>Add</button>
             </div>
 
             <div class="ingredient-result">
                 <h3>Cheese</h3>
-                <button onclick="addIngredient('Cheese')">Add</button>
+                <button>Add</button>
             </div>
 
             <div class="ingredient-result">
                 <h3>Tomatoes</h3>
-                <button onclick="addIngredient('Tomatoes')">Add</button>
+                <button>Add</button>
             </div>
 
             <div class="ingredient-result">
                 <h3>Eggs</h3>
-                <button onclick="addIngredient('Eggs')">Add</button>
+                <button>Add</button>
             </div>
 
             <div class="ingredient-result">
                 <h3>Pasta</h3>
-                <button onclick="addIngredient('Pasta')">Add</button>
+                <button>Add</button>
             </div>
 
             <div class="ingredient-result">
                 <h3>Onions</h3>
-                <button onclick="addIngredient('Onions')">Add</button>
+                <button>Add</button>
             </div>
 
             <div class="ingredient-result">
                 <h3>Potatoes</h3>
-                <button onclick="addIngredient('Potatoes')">Add</button>
+                <button>Add</button>
             </div>
 
         </div>
@@ -74,7 +95,3 @@
     </div>
 
 </main>
-
-<script src="makeMeal.js"></script>
-</body>
-</html>

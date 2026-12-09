@@ -1,15 +1,17 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Make Meals - MealMate</title>
+    <title>Make a Meal - MealMate</title>
+
     <link rel="stylesheet" href="makeMeal.css">
-    <script type="module" src="makeMeals.js"></script>
 </head>
 
 <body>
 
+    <!-- Header -->
     <header class="mealsheader">
         <h1>Make Your Meal</h1>
         <p>Find ingredients and create something delicious!</p>
@@ -19,83 +21,110 @@
         </button>
     </header>
 
-    <div class="ingredient-box">
-        <h2>My Ingredients</h2>
 
-        <div class="selected-ingredients">
+    <!-- Main Page Layout -->
+    <div class="make-main">
 
-            <div class="selected-ingredient">
-                <p>Chicken</p>
-                <button>Remove</button>
-            </div>
+        <!-- Left: Selected Ingredients -->
+        <div class="ingredient-box">
 
-            <div class="selected-ingredient">
-                <p>Rice</p>
-                <button>Remove</button>
-            </div>
+            <h2>My Ingredients</h2>
 
-            <div class="selected-ingredient">
-                <p>Cheese</p>
-                <button>Remove</button>
+            <div class="selected-ingredients">
+
+                <div class="selected-ingredient">
+                    <p>Chicken</p>
+                    <button>Remove</button>
+                </div>
+
+                <div class="selected-ingredient">
+                    <p>Rice</p>
+                    <button>Remove</button>
+                </div>
+
+                <div class="selected-ingredient">
+                    <p>Cheese</p>
+                    <button>Remove</button>
+                </div>
+
             </div>
 
         </div>
-    </div>
 
-    <!-- Right: Search Ingredients -->
-    <div class="ingredient-search-section">
 
-        <h2>Find Ingredients</h2>
+        <!-- Right: Search Ingredients -->
+        <div class="ingredient-search-section">
 
-        <div class="ingredient-search-form">
-            <input
-                type="text"
-                placeholder="Search for ingredients..."
-            >
+            <h2>Find Ingredients</h2>
 
-            <button class="search-button">Search</button>
-        </div>
+            <!-- Search Bar -->
+            <div class="ingredient-search-form">
 
-        <div class="ingredient-results">
+                <input
+                    type="text"
+                    placeholder="Search for ingredients..."
+                >
 
-            <div class="ingredient-result">
-                <h3>Chicken</h3>
-                <button>Add</button>
+                <button class="search-button">
+                    Search
+                </button>
+
             </div>
 
-            <div class="ingredient-result">
-                <h3>Rice</h3>
-                <button>Add</button>
-            </div>
 
-            <div class="ingredient-result">
-                <h3>Cheese</h3>
-                <button>Add</button>
-            </div>
+            <!-- Ingredient Results -->
+            <div class="ingredient-results">
 
-            <div class="ingredient-result">
-                <h3>Tomatoes</h3>
-                <button>Add</button>
-            </div>
+                <div class="ingredient-result">
+                    <h3>Chicken</h3>
+                    <button>Add</button>
+                </div>
 
-            <div class="ingredient-result">
-                <h3>Eggs</h3>
-                <button>Add</button>
-            </div>
+                <div class="ingredient-result">
+                    <h3>Rice</h3>
+                    <button>Add</button>
+                </div>
 
-            <div class="ingredient-result">
-                <h3>Pasta</h3>
-                <button>Add</button>
-            </div>
+                <div class="ingredient-result">
+                    <h3>Cheese</h3>
+                    <button>Add</button>
+                </div>
 
-            <div class="ingredient-result">
-                <h3>Onions</h3>
-                <button>Add</button>
-            </div>
+                <div class="ingredient-result">
+                    <h3>Tomatoes</h3>
+                    <button>Add</button>
+                </div>
 
-            <div class="ingredient-result">
-                <h3>Potatoes</h3>
-                <button>Add</button>
+                <div class="ingredient-result">
+                    <h3>Eggs</h3>
+                    <button>Add</button>
+                </div>
+
+                <div class="ingredient-result">
+                    <h3>Pasta</h3>
+                    <button>Add</button>
+                </div>
+
+                <div class="ingredient-result">
+                    <h3>Onions</h3>
+                    <button>Add</button>
+                </div>
+
+                <div class="ingredient-result">
+                    <h3>Potatoes</h3>
+                    <button>Add</button>
+                </div>
+
+                <div class="ingredient-result">
+                    <h3>Broccoli</h3>
+                    <button>Add</button>
+                </div>
+
+                <div class="ingredient-result">
+                    <h3>Carrots</h3>
+                    <button>Add</button>
+                </div>
+
             </div>
 
         </div>
@@ -103,3 +132,4 @@
     </div>
 
 </body>
+</html>

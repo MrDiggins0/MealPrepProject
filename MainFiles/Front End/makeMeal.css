@@ -1,4 +1,51 @@
-/* Main Layout */
+
+/* General Page Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #DFF4EE;
+    color: #333;
+}
+
+/* Header */
+.mealsheader {
+    background-color: #3b8f62;
+    padding: 20px 30px;
+    color: white;
+    text-align: center;
+}
+
+.mealsheader h1 {
+    margin: 0;
+    font-size: 35px;
+}
+
+.mealsheader p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+/* Back Home Button */
+.backbutton {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 50px;
+    background-color: #2f704e;
+    color: white;
+    cursor: pointer;
+    font-size: 25px;
+    z-index: 1000;
+}
+
+.backbutton:hover {
+    background-color: #286b47;
+}
+
+/* Main Page Layout */
 .make-main {
     display: flex;
     gap: 40px;
@@ -16,6 +63,7 @@
     padding: 25px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.12);
     overflow-y: auto;
+    box-sizing: border-box;
 }
 
 .ingredient-box h2,
@@ -88,6 +136,10 @@
     outline: none;
 }
 
+.ingredient-search-form input:focus {
+    border-color: #2f704e;
+}
+
 .search-button {
     padding: 12px 22px;
     border: none;
@@ -95,9 +147,14 @@
     background-color: #3b8f62;
     color: white;
     cursor: pointer;
+    font-size: 16px;
 }
 
-/* Scrollable Results */
+.search-button:hover {
+    background-color: #286b47;
+}
+
+/* Scrollable Ingredient Results */
 .ingredient-results {
     display: flex;
     flex-direction: column;
@@ -134,8 +191,13 @@
     cursor: pointer;
 }
 
+.ingredient-result button:hover {
+    background-color: #286b47;
+}
+
 /* Mobile Layout */
 @media (max-width: 750px) {
+
     .make-main {
         flex-direction: column;
     }
@@ -145,41 +207,11 @@
         width: 100%;
         box-sizing: border-box;
     }
-}
 
-/* Header */
-.mealsheader {
-    background-color: #3b8f62;
-    padding: 20px 30px;
-    color: white;
-    text-align: center;
-}
+    .backbutton {
+        position: static;
+        margin-top: 15px;
+        font-size: 18px;
+    }
 
-.mealsheader h1 {
-    margin: 0;
-    font-size: 35px;
-}
-
-.mealsheader p {
-    margin: 5px 0 0;
-    font-size: 14px;
-}
-
-/* Back Home Button */
-.backbutton {
-    position: absolute;
-    top: 10px;
-    right: 15px;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 50px;
-    background-color: #2f704e;
-    color: white;
-    cursor: pointer;
-    font-size: 25px;
-    z-index: 1000;
-}
-
-.backbutton:hover {
-    background-color: #286b47;
 }

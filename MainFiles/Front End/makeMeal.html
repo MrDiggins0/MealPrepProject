@@ -1,42 +1,80 @@
-<!-- Meal Search Section -->
-<main class="find-main">
 
-    <div class="find-search-form">
-        <input
-            type="text"
-            class="find-search"
-            placeholder="Search for meals or ingredients..."
-        >
+<main class="make-main">
 
-        <button class="search-button">
-            Search
-        </button>
+    <!-- Left: Selected Ingredients -->
+    <div class="ingredient-box">
+        <h2>My Ingredients</h2>
+
+        <div id="selected-ingredients">
+            <p class="empty-message">No ingredients added yet.</p>
+        </div>
     </div>
 
-    <!-- Meal Search Results -->
-    <div class="meal-results">
+    <!-- Right: Search Ingredients -->
+    <div class="ingredient-search-section">
 
-        <div class="meal-result">
-            <div class="meal-result-details">
-                <h3>Chicken and Rice</h3>
-                <p>Chicken, rice, and vegetables.</p>
-            </div>
+        <h2>Find Ingredients</h2>
+
+        <div class="ingredient-search-form">
+            <input
+                type="text"
+                id="ingredient-search"
+                placeholder="Search for ingredients..."
+            >
+
+            <button class="search-button" onclick="searchIngredients()">
+                Search
+            </button>
         </div>
 
-        <div class="meal-result">
-            <div class="meal-result-details">
-                <h3>Spaghetti</h3>
-                <p>Pasta with tomato sauce.</p>
-            </div>
-        </div>
+        <div class="ingredient-results" id="ingredient-results">
 
-        <div class="meal-result">
-            <div class="meal-result-details">
-                <h3>Chicken Alfredo</h3>
-                <p>Creamy Alfredo pasta with chicken.</p>
+            <div class="ingredient-result">
+                <h3>Chicken</h3>
+                <button onclick="addIngredient('Chicken')">Add</button>
             </div>
+
+            <div class="ingredient-result">
+                <h3>Rice</h3>
+                <button onclick="addIngredient('Rice')">Add</button>
+            </div>
+
+            <div class="ingredient-result">
+                <h3>Cheese</h3>
+                <button onclick="addIngredient('Cheese')">Add</button>
+            </div>
+
+            <div class="ingredient-result">
+                <h3>Tomatoes</h3>
+                <button onclick="addIngredient('Tomatoes')">Add</button>
+            </div>
+
+            <div class="ingredient-result">
+                <h3>Eggs</h3>
+                <button onclick="addIngredient('Eggs')">Add</button>
+            </div>
+
+            <div class="ingredient-result">
+                <h3>Pasta</h3>
+                <button onclick="addIngredient('Pasta')">Add</button>
+            </div>
+
+            <div class="ingredient-result">
+                <h3>Onions</h3>
+                <button onclick="addIngredient('Onions')">Add</button>
+            </div>
+
+            <div class="ingredient-result">
+                <h3>Potatoes</h3>
+                <button onclick="addIngredient('Potatoes')">Add</button>
+            </div>
+
         </div>
 
     </div>
 
 </main>
+
+<script src="makeMeal.js"></script>
+</body>
+</html>

@@ -5,13 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Make a Meal - MealMate</title>
-
     <link rel="stylesheet" href="makeMeal.css">
 </head>
 
 <body>
-
-    <!-- Header -->
     <header class="mealsheader">
         <h1>Make Your Meal</h1>
         <p>Find ingredients and create something delicious!</p>
@@ -21,115 +18,107 @@
         </button>
     </header>
 
-
-    <!-- Main Page Layout -->
     <div class="make-main">
 
-        <!-- Left: Selected Ingredients -->
         <div class="ingredient-box">
-
             <h2>My Ingredients</h2>
-
-            <div class="selected-ingredients">
-
-                <div class="selected-ingredient">
-                    <p>Chicken</p>
-                    <button>Remove</button>
-                </div>
-
-                <div class="selected-ingredient">
-                    <p>Rice</p>
-                    <button>Remove</button>
-                </div>
-
-                <div class="selected-ingredient">
-                    <p>Cheese</p>
-                    <button>Remove</button>
-                </div>
-
-            </div>
-
+            <div class="selected-ingredients"></div>
         </div>
 
-
-        <!-- Right: Search Ingredients -->
         <div class="ingredient-search-section">
-
             <h2>Find Ingredients</h2>
 
-            <!-- Search Bar -->
             <div class="ingredient-search-form">
-
                 <input
+                    id="ingredientSearch"
                     type="text"
                     placeholder="Search for ingredients..."
                 >
-
-                <button class="search-button">
+                <button class="search-button" id="searchIngredients">
                     Search
                 </button>
-
             </div>
 
-
-            <!-- Ingredient Results -->
-            <div class="ingredient-results">
-
-                <div class="ingredient-result">
-                    <h3>Chicken</h3>
-                    <button>Add</button>
-                </div>
-
-                <div class="ingredient-result">
-                    <h3>Rice</h3>
-                    <button>Add</button>
-                </div>
-
-                <div class="ingredient-result">
-                    <h3>Cheese</h3>
-                    <button>Add</button>
-                </div>
-
-                <div class="ingredient-result">
-                    <h3>Tomatoes</h3>
-                    <button>Add</button>
-                </div>
-
-                <div class="ingredient-result">
-                    <h3>Eggs</h3>
-                    <button>Add</button>
-                </div>
-
-                <div class="ingredient-result">
-                    <h3>Pasta</h3>
-                    <button>Add</button>
-                </div>
-
-                <div class="ingredient-result">
-                    <h3>Onions</h3>
-                    <button>Add</button>
-                </div>
-
-                <div class="ingredient-result">
-                    <h3>Potatoes</h3>
-                    <button>Add</button>
-                </div>
-
-                <div class="ingredient-result">
-                    <h3>Broccoli</h3>
-                    <button>Add</button>
-                </div>
-
-                <div class="ingredient-result">
-                    <h3>Carrots</h3>
-                    <button>Add</button>
-                </div>
-
-            </div>
-
+            <div class="ingredient-results"></div>
         </div>
 
     </div>
 
+    <section class="meal-creation">
+        <h2>Create Your Meal</h2>
+
+        <form id="createMealForm">
+            <label for="meal_name">Meal Name</label>
+            <input id="meal_name" name="meal_name" type="text" required>
+
+            <label for="description">Description</label>
+            <textarea id="description" name="description"></textarea>
+
+            <h3>Nutritional Information</h3>
+
+            <div class="nutrition-grid">
+                <div>
+                    <label for="servings">Servings</label>
+                    <input id="servings" name="servings" type="number" min="1" required>
+                </div>
+
+                <div>
+                    <label for="calories">Calories</label>
+                    <input id="calories" name="calories" type="number" min="0">
+                </div>
+
+                <div>
+                    <label for="protein">Protein (g)</label>
+                    <input id="protein" name="protein" type="number" min="0" step="any">
+                </div>
+
+                <div>
+                    <label for="carbs">Carbs (g)</label>
+                    <input id="carbs" name="carbs" type="number" min="0" step="any">
+                </div>
+
+                <div>
+                    <label for="fat">Fat (g)</label>
+                    <input id="fat" name="fat" type="number" min="0" step="any">
+                </div>
+
+                <div>
+                    <label for="fiber">Fiber (g)</label>
+                    <input id="fiber" name="fiber" type="number" min="0" step="any">
+                </div>
+
+                <div>
+                    <label for="sugar">Sugar (g)</label>
+                    <input id="sugar" name="sugar" type="number" min="0" step="any">
+                </div>
+
+                <div>
+                    <label for="saturated_fat">Saturated Fat (g)</label>
+                    <input id="saturated_fat" name="saturated_fat" type="number" min="0" step="any">
+                </div>
+
+                <div>
+                    <label for="trans_fat">Trans Fat (g)</label>
+                    <input id="trans_fat" name="trans_fat" type="number" min="0" step="any">
+                </div>
+
+                <div>
+                    <label for="sodium">Sodium (mg)</label>
+                    <input id="sodium" name="sodium" type="number" min="0" step="any">
+                </div>
+
+                <div>
+                    <label for="cholesterol">Cholesterol (mg)</label>
+                    <input id="cholesterol" name="cholesterol" type="number" min="0" step="any">
+                </div>
+            </div>
+
+            <button type="submit" id="createMealButton">
+                Create Meal
+            </button>
+        </form>
+    </section>
+
+    <script type="module" src="makeMeal.js"></script>
 </body>
 </html>

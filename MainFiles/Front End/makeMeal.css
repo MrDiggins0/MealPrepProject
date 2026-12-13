@@ -213,3 +213,81 @@ body {
     }
 
 }
+
+
+/* Meal Creation Section */
+.meal-creation {
+    width: 90%;
+    margin: 0 auto 50px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    box-sizing: border-box;
+}
+
+.meal-creation h2,
+.meal-creation h3 {
+    color: #2f704e;
+}
+
+.meal-creation form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.meal-creation input,
+.meal-creation textarea {
+    padding: 12px;
+    border: 2px solid #3b8f62;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.meal-creation textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.nutrition-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.nutrition-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#createMealButton {
+    margin-top: 15px;
+}
+
+.meal-creation button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #3b8f62;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.meal-creation button:hover {
+    background-color: #286b47;
+}
+
+.meal-creation button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 750px) {
+    .nutrition-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

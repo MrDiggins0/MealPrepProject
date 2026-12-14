@@ -289,3 +289,91 @@
         width: 100%;
     }
 }
+
+/* Login and Registration */
+
+#login-section h2,
+#register-section h2 {
+    margin: 20px 0;
+}
+
+#login-form,
+#signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#login-form input,
+#signup-form input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+#login-form input:focus,
+#signup-form input:focus {
+    outline: none;
+    border-color: #4caf50;
+}
+
+/* Login and Registration Buttons */
+
+#login-form button,
+#signup-form button,
+#show-register,
+#show-login {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #4caf50;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#login-form button,
+#signup-form button {
+    background-color: #4caf50;
+    color: white;
+}
+
+#show-register,
+#show-login {
+    background-color: transparent;
+    color: #2e7d32;
+}
+
+#login-section p,
+#register-section p {
+    font-size: 14px;
+    font-weight: normal;
+    margin: 20px 0 10px;
+}
+
+#message:empty {
+    display: none;
+}
+
+.password-field {
+    position: relative;
+}
+
+#login-form .password-field input {
+    padding-right: 45px;
+}
+
+#login-form .toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    width: auto;
+    padding: 0;
+    color: #777;
+    cursor: pointer;
+}

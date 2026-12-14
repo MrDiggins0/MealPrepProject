@@ -84,3 +84,17 @@ document.getElementById("login-form").addEventListener("submit", async (event) =
 
     window.location.href = "front.html";
 });
+const togglePassword = document.querySelector(".toggle-password");
+const passwordInput = document.getElementById("login-password");
+
+togglePassword.addEventListener("click", () => {
+    
+    if (passwordInput.type === "password") {
+        passwordInput.type = "text";
+    } else {
+        passwordInput.type = "password";
+    }
+
+    togglePassword.setAttribute("aria-label",
+        passwordInput.type === "password" ? "Show password" : "Hide password");
+});
